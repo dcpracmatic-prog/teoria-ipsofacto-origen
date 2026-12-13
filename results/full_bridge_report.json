@@ -1,0 +1,15 @@
+{
+  "S_preexistence_vacuum": 64.0,
+  "bipolar_pair_Q_net_initial": -2.220446049250313e-16,
+  "bipolar_pair_Q_abs_initial": 3.505504068271605,
+  "max_energy_drift": 6.742655575076029e-05,
+  "max_Q_net_drift": 1.1102230246251565e-15,
+  "final_ipr_rho": 2.360674407295041,
+  "final_max_rho": 0.49887787973954456,
+  "final_edge_rho": 0.0029875500457687727,
+  "max_remnant_EI2": 0.01633359706500147,
+  "min_g00_at_mass": 0.9683661935658523,
+  "g00_at_vacuum_edge": 1.0,
+  "max_dz_dilation": 1.0162023391677482,
+  "recursive_laplacian_l2": 0.09160266914574959
+}

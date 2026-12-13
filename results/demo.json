@@ -1,0 +1,9 @@
+{
+  "model": "dimensionless exploratory lattice action",
+  "seed": 7,
+  "n": 32,
+  "action": 8.251371300630115,
+  "max_gradient_fd_error": 1.4493714284302683e-09,
+  "gradient_l2_error": 5.634754272300144e-09,
+  "status": "software consistency check only; not physical validation"
+}

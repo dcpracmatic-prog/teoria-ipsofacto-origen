@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Carpeta de historial archivado (ignorada en git y para auditorías automáticas)
+historial_de_modelos_basura/
+
+*.pyc
+.ipynb_checkpoints/

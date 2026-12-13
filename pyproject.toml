@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "origen-research"
+version = "0.9.0.dev0"
+description = "Exploratory mathematical-computational research for ORIGEN"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

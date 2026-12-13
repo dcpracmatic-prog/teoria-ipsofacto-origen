@@ -1,0 +1,25 @@
+{
+  "n_qubits": 8,
+  "architecture": "Hourglass_2x2_alternating_E_neq_I",
+  "max_I_EI_mu0_bits": 5.860950073612983,
+  "max_I_13_mu0_bits": 1.1870702386608052,
+  "max_I_13_mu1_bits": 1.3330967266309135,
+  "asym_eps0": 8.326672684688674e-17,
+  "asym_eps005": 0.1413149159902089,
+  "ideal_mean_abs_Z": 0.017333984375,
+  "ideal_bat_antiparallel_ZZ": -0.35302734375,
+  "noisy_bat_antiparallel_ZZ": -0.317138671875,
+  "nisq_rel_error": 0.10165975103705643,
+  "real_qpu": {
+    "backend": "ibm_kingston",
+    "mean_abs_Z": 0.05279541015625,
+    "bat_antiparallel_ZZ": -0.26806640625,
+    "EI_corr_ZZ": 0.2662353515625,
+    "job_id": "dcfct7namn1s73asogng",
+    "shots": 4096
+  },
+  "PASS_Z2_SYMMETRY": true,
+  "PASS_ANTIPARALLEL_BATTERIES": true,
+  "PASS_IMPERFECTION_SYMMETRY_BREAK": true,
+  "PASS_NISQ_ROBUSTNESS": true
+}
