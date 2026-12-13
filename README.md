@@ -42,7 +42,7 @@ Registros verificables: 8 qubits en [`results/qpu/`](results/qpu/) y campañas 1
 
 ## Estructura del Repositorio
 
-Actualizado el 2026-12-13 (v1.1 + auditoría + EQG malla). Contenido verificado: 60 archivos. Limpieza: los duplicados exactos 16Q de Kingston y Fez se retiraron de `results/qpu/`; cada campaña queda una sola vez en `results-9/` y `results-10/`.
+Actualizado el 2026-12-13 (v1.1 + auditoría + EQG malla). Contenido verificado: 69 archivos. Limpieza: los duplicados exactos 16Q de Kingston y Fez se retiraron de `results/qpu/`; cada campaña queda una sola vez en `results-9/` y `results-10/`.
 
 - `src/origen/`: Módulos base (`action.py`, `network_bridge.py`, `run_demo.py`).
 - `notebooks/` (14): Notebooks autosuficientes listos para Kaggle y IBM Quantum.
@@ -54,6 +54,7 @@ Actualizado el 2026-12-13 (v1.1 + auditoría + EQG malla). Contenido verificado:
 - `results/qpu/`: Reportes de 8 qubits (`ibm_kingston`, `ibm_marrakesh`) con `Job IDs` verificables. Los 16Q viven en `results-9/` (Kingston) y `results-10/` (Fez), sin duplicar.
 - `results/results-9/` y `results/results-10/`: Resultados de las corridas 16Q (reporte, conteos crudos, gráficas y zip de resultados).
 - `results/eqg/`: Pruebas completas de la teoría con EQG malla en QPU (reporte, conteos crudos y gráfica).
+- `origen-v0.3/`: Polaridades independientes con desfase (código, notebook, informe, CSV y gráficas); deriva secular de la razón $I/E$ sin ciclo límite ni atractor.
 - `paper/`: Sección experimental lista para LaTeX (`.tex`) y Word (`.docx`).
 - `.github/workflows/tests.yml`: Integración continua con `pytest`.
 - Raíz: `pyproject.toml`, `requirements.txt`, `.gitignore` y `LICENSE` (AGPL-3.0).
