@@ -8,7 +8,7 @@ Se realizaron cuatro campañas experimentales independientes cuyos identificador
     \item \textbf{Núcleo $2\times 2$ de 8 qubits (v1) en \texttt{ibm\_kingston}} (\texttt{Job ID: dcfct7namn1s73asogng}): circuito de profundidad 16 (64 puertas) con separación $E_k \neq I_k$ e imperfección $\epsilon = 0.05$.
     \item \textbf{Réplica $2\times 2$ de 8 qubits (v1) en \texttt{ibm\_marrakesh}} (\texttt{Job ID: dcfda7d97ukc738to300}): mismo circuito ejecutado en un segundo procesador superconductor independiente.
     \item \textbf{Malla $2\times 4$ de 16 qubits con 4 controles causales en \texttt{ibm\_kingston}} (\texttt{Job ID: dcfdr25orb1c738v3j20}): lote único (\textit{SamplerV2}) con cuatro variantes simultáneas: (A) ORIGEN ($\mu_a = 0, \epsilon = 0.05, +$), (B) Vacío ($\epsilon = 0$), (C) Inversión $Z_2$ ($-$) y (D) Masa competidora ($+\mu_a = 1.8$).
-    \item \textbf{Réplica de la malla $2\times 4$ de 16 qubits en \texttt{ibm\_fez}} (\texttt{Job ID: dcfe2ptorb1c738v3rg0}): mismos cuatro controles A--D en un segundo procesador de 16 qubits.
+    \item \textbf{Réplica $2\times 4$ de 16 qubits en \texttt{ibm\_fez}} (\texttt{Job ID: dcfe2ptorb1c738v3rg0}): ejecución independiente del mismo lote de 4 controles causales en un tercer procesador superconductor.
 \end{enumerate}
 
 \subsection{Resultados y auditoría cuantitativa}
@@ -37,23 +37,7 @@ v1 (8Q, $2\times 2$) & \texttt{ibm\_marrakesh} & $-0.2073$ & $+0.2239$ & --- & -
 \end{tabular}
 \end{table}
 
-En hardware real, tanto \texttt{ibm\_kingston} como \texttt{ibm\_marrakesh} conservaron la polaridad antiparalela entre baterías vecinas ($\langle Z_{E_u} Z_{E_v} \rangle < 0$) y el acoplamiento interno entre sustratos ($\langle Z_E Z_I \rangle > 0$), con atenuaciones respecto al simulador ideal del $24.07\%$ (8Q, Kingston), $41.29\%$ (8Q, Marrakesh) y $39.76\%$ (16Q, Kingston, atribuible a los \textit{SWAPs} adicionales de transpilación en topología \textit{heavy-hex}). En el lote controlado de 16 qubits, la inversión de polaridad $Z_2$ mantuvo invariante la correlación de baterías ($-0.1603$ frente a $-0.1776$) mientras invirtió el signo de $\langle Z_{\text{diff}} \rangle$ ($+0.0913 \to -0.0762$), y la activación de la masa competidora $+\mu_a = 1.8$ revirtió el acoplamiento de baterías ($-0.1603 \to +0.1907$) y redujo en un factor $3.4\times$ la correlación de largo alcance ($-0.1093 \to +0.0320$).
-
-\subsection{Registro JSON verificado (\texttt{ibm\_marrakesh}, 8 qubits)}
-\begin{verbatim}
-{
-  "n_qubits": 8,
-  "architecture": "Hourglass_2x2_alternating_E_neq_I",
-  "ideal_bat_antiparallel_ZZ": -0.35302734375,
-  "real_qpu": {
-    "backend": "ibm_marrakesh",
-    "job_id": "dcfda7d97ukc738to300",
-    "mean_abs_Z": 0.0535888671875,
-    "bat_antiparallel_ZZ": -0.207275390625,
-    "EI_corr_ZZ": 0.223876953125
-  }
-}
-\end{verbatim}
+En hardware real, \texttt{ibm\_kingston}, \texttt{ibm\_marrakesh} e \texttt{ibm\_fez} conservaron la polaridad antiparalela entre baterías vecinas ($\langle Z_{E_u} Z_{E_v} \rangle < 0$) y el acoplamiento interno entre sustratos ($\langle Z_E Z_I \rangle > 0$), con atenuaciones respecto al simulador ideal del $24.07\%$ (8Q, Kingston), $41.29\%$ (8Q, Marrakesh), $39.76\%$ (16Q, Kingston) y $51.63\%$ (16Q, Fez). En ambos lotes de 16 qubits, la activación de la masa competidora $+\mu_a = 1.8$ revirtió el acoplamiento de baterías ($-0.1603 \to +0.1907$ en Kingston; $-0.1287 \to +0.0946$ en Fez) y redujo la correlación de largo alcance en un factor $3.4\times$ (Kingston) y $5.6\times$ (Fez).
 
 \subsection{Limitaciones declaradas (auditoría 2026-12-13)}
 La corrida de \texttt{ibm\_fez} no reproduce limpio el patrón $Z_2$ de Kingston: $\langle Z_{\text{diff}} \rangle$ pasa de $-0.0161$ (A) a $+0.1089$ (C), con el vacío B en $-0.2070$, frente a $+0.0913 \to -0.0762$ en Kingston; la atenuación de A frente al ideal es $51.63\%$ en Fez contra $39.76\%$ en Kingston. Mayor ruido efectivo en esa corrida es una explicación posible, no demostrada, con una sola corrida por backend. En ambas campañas 16Q, \texttt{PASS\_QPU\_ROBUSTNESS} y \texttt{PASS\_SIM\_NISQ\_ROBUSTNESS} dieron \texttt{false}: el umbral de robustez definido en los propios reportes no se alcanzó. Con 4,096 disparos el error estadístico de una correlación $ZZ$ es del orden de $1/\sqrt{4096} \approx 0.016$; en Kingston, A vs B en baterías difiere $0.014$, dentro de ese margen, y en $\langle Z_E Z_I \rangle$ el vacío B ($+0.2001$) supera a ORIGEN A ($+0.1883$), por lo que con estos datos no se puede afirmar que A se distingue de B.
