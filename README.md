@@ -37,4 +37,4 @@ Todos los registros y archivos JSON verificables se encuentran en [`results/qpu/
 - `paper/`: Sección experimental lista para LaTeX (`.tex`) y Word (`.docx`).
 - `experiments/` y `tests/`: Scripts de validación CPU y pruebas unitarias (`pytest`).
 - `notebooks/ORIGEN_QPU_16Q_malla_2x4_TIF.ipynb`: Notebook TIF 16 qubits, malla 2×4 (Kaggle / IBM Quantum).
-- `results/results-10/`: Resultados de la corrida 16Q (reporte, conteos crudos, gráficas y zip de resultados).
+- `results/results-9/` y `results/results-10/`: Resultados de las corridas 16Q (reporte, conteos crudos, gráficas y zip de resultados).
