@@ -1,0 +1,225 @@
+{
+  "version": "ORIGEN-QPU-16Q-TEORIA-CON-EQG-MALLA",
+  "author": "Arturo Salvador Balderas Hernandez",
+  "orcid": "0009-0002-9090-8778",
+  "backend": "ibm_kingston",
+  "job_id": "dcfg060m0k8s738nousg",
+  "shots": 4096,
+  "mesh_layout": [
+    39,
+    33,
+    53,
+    54,
+    51,
+    52,
+    50,
+    49,
+    55,
+    59,
+    74,
+    75,
+    72,
+    73,
+    58,
+    71
+  ],
+  "transpile_meta": {
+    "A_ORIGEN_mu0_eps005|QISKIT_L3": {
+      "depth": 270,
+      "cz": 345,
+      "seed": 42
+    },
+    "A_ORIGEN_mu0_eps005|EQG_MALLA_L3": {
+      "depth": 251,
+      "cz": 337,
+      "seed": 42
+    },
+    "B_VACUUM_mu0_eps0|QISKIT_L3": {
+      "depth": 325,
+      "cz": 358,
+      "seed": 1
+    },
+    "B_VACUUM_mu0_eps0|EQG_MALLA_L3": {
+      "depth": 249,
+      "cz": 337,
+      "seed": 42
+    },
+    "C_Z2_FLIP_mu0_eps005|QISKIT_L3": {
+      "depth": 270,
+      "cz": 345,
+      "seed": 42
+    },
+    "C_Z2_FLIP_mu0_eps005|EQG_MALLA_L3": {
+      "depth": 250,
+      "cz": 337,
+      "seed": 42
+    },
+    "D_YUKAWA_mu18_eps005|QISKIT_L3": {
+      "depth": 271,
+      "cz": 345,
+      "seed": 42
+    },
+    "D_YUKAWA_mu18_eps005|EQG_MALLA_L3": {
+      "depth": 251,
+      "cz": 337,
+      "seed": 42
+    }
+  },
+  "statevector_controls": {
+    "A_ORIGEN_mu0_eps005": {
+      "I_07_bits": 0.15110558373213756,
+      "Z_diff": 0.07898400266587487
+    },
+    "B_VACUUM_mu0_eps0": {
+      "I_07_bits": 0.15122833938417424,
+      "Z_diff": 1.2488653774317404e-17
+    },
+    "C_Z2_FLIP_mu0_eps005": {
+      "I_07_bits": 0.15109808787047285,
+      "Z_diff": -0.0789840026658757
+    },
+    "D_YUKAWA_mu18_eps005": {
+      "I_07_bits": 4.836814453401672e-06,
+      "Z_diff": 0.100914463414773
+    }
+  },
+  "sim_ideal": {
+    "A_ORIGEN_mu0_eps005": {
+      "mean_abs_Z": 0.013031005859375,
+      "zz_bat": -0.2660156250000251,
+      "zz_long": -0.1881103515625,
+      "zz_ei": 0.33599853515625,
+      "z_diff": 0.09716796875
+    },
+    "B_VACUUM_mu0_eps0": {
+      "mean_abs_Z": 0.008148193359375,
+      "zz_bat": -0.26137695312502446,
+      "zz_long": -0.175048828125,
+      "zz_ei": 0.34503173828125,
+      "z_diff": 0.0068359375
+    },
+    "C_Z2_FLIP_mu0_eps005": {
+      "mean_abs_Z": 0.0125732421875,
+      "zz_bat": -0.2574218750000273,
+      "zz_long": -0.18017578125,
+      "zz_ei": 0.3338623046875,
+      "z_diff": -0.0390625
+    },
+    "D_YUKAWA_mu18_eps005": {
+      "mean_abs_Z": 0.015411376953125,
+      "zz_bat": 0.2524414062500309,
+      "zz_long": 0.005126953125,
+      "zz_ei": 0.40875244140625,
+      "z_diff": 0.138671875
+    }
+  },
+  "sim_noisy": {
+    "A_ORIGEN_mu0_eps005": {
+      "mean_abs_Z": 0.025634765625,
+      "zz_bat": -0.2011718749999931,
+      "zz_long": -0.16162109375,
+      "zz_ei": 0.2568359375,
+      "z_diff": 0.087890625
+    },
+    "B_VACUUM_mu0_eps0": {
+      "mean_abs_Z": 0.0225830078125,
+      "zz_bat": -0.19550781249999347,
+      "zz_long": -0.18017578125,
+      "zz_ei": 0.280029296875,
+      "z_diff": 0.080078125
+    },
+    "C_Z2_FLIP_mu0_eps005": {
+      "mean_abs_Z": 0.0235595703125,
+      "zz_bat": -0.20507812499999287,
+      "zz_long": -0.15478515625,
+      "zz_ei": 0.251708984375,
+      "z_diff": -0.017578125
+    },
+    "D_YUKAWA_mu18_eps005": {
+      "mean_abs_Z": 0.0218505859375,
+      "zz_bat": 0.22539062499999163,
+      "zz_long": 0.01171875,
+      "zz_ei": 0.319580078125,
+      "z_diff": 0.0625
+    }
+  },
+  "qpu_metrics": {
+    "A_ORIGEN_mu0_eps005|QISKIT_L3": {
+      "mean_abs_Z": 0.08154296875,
+      "zz_bat": -0.17631835937501925,
+      "zz_long": -0.135009765625,
+      "zz_ei": 0.215087890625,
+      "z_diff": 0.1083984375
+    },
+    "A_ORIGEN_mu0_eps005|EQG_MALLA_L3": {
+      "mean_abs_Z": 0.077728271484375,
+      "zz_bat": -0.18925781250002202,
+      "zz_long": -0.1329345703125,
+      "zz_ei": 0.24176025390625,
+      "z_diff": 0.00146484375
+    },
+    "B_VACUUM_mu0_eps0|QISKIT_L3": {
+      "mean_abs_Z": 0.069671630859375,
+      "zz_bat": -0.155419921875016,
+      "zz_long": -0.116455078125,
+      "zz_ei": 0.20050048828125,
+      "z_diff": -0.06640625
+    },
+    "B_VACUUM_mu0_eps0|EQG_MALLA_L3": {
+      "mean_abs_Z": 0.08038330078125,
+      "zz_bat": -0.17875976562501902,
+      "zz_long": -0.1243896484375,
+      "zz_ei": 0.246826171875,
+      "z_diff": -0.07177734375
+    },
+    "C_Z2_FLIP_mu0_eps005|QISKIT_L3": {
+      "mean_abs_Z": 0.08056640625,
+      "zz_bat": -0.17670898437501822,
+      "zz_long": -0.129150390625,
+      "zz_ei": 0.2386474609375,
+      "z_diff": 0.0263671875
+    },
+    "C_Z2_FLIP_mu0_eps005|EQG_MALLA_L3": {
+      "mean_abs_Z": 0.0826416015625,
+      "zz_bat": -0.19028320312502095,
+      "zz_long": -0.131591796875,
+      "zz_ei": 0.2293701171875,
+      "z_diff": -0.2236328125
+    },
+    "D_YUKAWA_mu18_eps005|QISKIT_L3": {
+      "mean_abs_Z": 0.08709716796875,
+      "zz_bat": 0.1721679687500184,
+      "zz_long": -0.0025634765625,
+      "zz_ei": 0.2869873046875,
+      "z_diff": 0.07177734375
+    },
+    "D_YUKAWA_mu18_eps005|EQG_MALLA_L3": {
+      "mean_abs_Z": 0.091033935546875,
+      "zz_bat": 0.18178710937501996,
+      "zz_long": 0.0123291015625,
+      "zz_ei": 0.28936767578125,
+      "z_diff": -0.00244140625
+    }
+  },
+  "nisq_bat_rel_error": 0.24375917767997993,
+  "PASS_SIM_ANTIPARALLEL": true,
+  "PASS_SIM_Z2_INVARIANCE": true,
+  "PASS_SIM_YUKAWA_SUPPRESSION": true,
+  "PASS_SIM_NISQ_ROBUSTNESS": true,
+  "QISKIT_L3": {
+    "qpu_bat_rel_error_vs_ideal": 0.3371879588839844,
+    "PASS_QPU_ANTIPARALLEL": true,
+    "PASS_QPU_EI_COUPLING": true,
+    "PASS_QPU_Z2_INVARIANCE": true,
+    "PASS_QPU_YUKAWA_COMPETITION": true,
+    "PASS_QPU_ROBUSTNESS": true
+  },
+  "EQG_MALLA_L3": {
+    "qpu_bat_rel_error_vs_ideal": 0.28854625550659235,
+    "PASS_QPU_ANTIPARALLEL": true,
+    "PASS_QPU_EI_COUPLING": true,
+    "PASS_QPU_Z2_INVARIANCE": true,
+    "PASS_QPU_YUKAWA_COMPETITION": true,
+    "PASS_QPU_ROBUSTNESS": true
+  }
+}
