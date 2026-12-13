@@ -31,10 +31,17 @@ Todos los registros y archivos JSON verificables se encuentran en [`results/qpu/
 - **Lente Gravitacional Débil KiDS-1000 (ciego, $\eta = 1$):** `origen_nu` obtiene el 1.er lugar en `Brouwer+21` (`N=60`, $\chi^2_{\text{red}} = 4.99$, `RMSE = 0.151 dex`, frente a `44.91` newtoniano).
 
 ## Estructura del Repositorio
+
+Actualizado el 2026-12-13. Contenido verificado: 56 archivos (55 de trabajo + `LICENSE`).
+
 - `src/origen/`: Módulos base (`action.py`, `network_bridge.py`, `run_demo.py`).
-- `notebooks/`: Notebooks autosuficientes listos para Kaggle y IBM Quantum.
-- `results/qpu/`: Reportes JSON verificables con `Job IDs`, conteos crudos y gráficas de hardware real.
-- `paper/`: Sección experimental lista para LaTeX (`.tex`) y Word (`.docx`).
-- `experiments/` y `tests/`: Scripts de validación CPU y pruebas unitarias (`pytest`).
-- `notebooks/ORIGEN_QPU_16Q_malla_2x4_TIF.ipynb`: Notebook TIF 16 qubits, malla 2×4 (Kaggle / IBM Quantum).
+- `notebooks/` (11): Notebooks autosuficientes listos para Kaggle y IBM Quantum.
+  - Validación y falsación: `ORIGEN_3D_GPU_Validation.ipynb`, `ORIGEN_Hourglass_Bipolar_Audit.ipynb`, `ORIGEN_Lensing_and_PDE_Falsation_v2.ipynb`, `ORIGEN_Observational_SPARC_Falsation.ipynb`, `ORIGEN_QUMOND_Hourglass_3D_GPU.ipynb`.
+  - QPU: `ORIGEN_QPU_Discrete_Core.ipynb`, `ORIGEN_QPU_v2_Controlled_Audit.ipynb`, `ORIGEN_QPU_16Q_2x4_Lattice.ipynb`.
+  - TIF: `ORIGEN_QPU_nucleo_discreto_2x2_TIF.ipynb` (8 qubits, red 2×2), `ORIGEN_QPU_16Q_malla_2x4_TIF.ipynb` y `ORIGEN_QPU_16Q_malla_2x4_TIF_2.ipynb` (16 qubits, malla 2×4).
+- `experiments/` (6 scripts) y `tests/` (3 archivos): Scripts de validación CPU y pruebas unitarias (`pytest`).
+- `results/`: Reportes JSON de validación CPU y GPU (`cpu_complete_2d_longrange.json`, `deep_validation.json`, `demo.json`, `full_bridge_report.json`, `phase_scan.json`, `qball_interaction_force.json`, `quaternionic_qball.json`, `ruthless_falsation_cpu.json`).
+- `results/qpu/`: Reportes JSON verificables con `Job IDs`, conteos crudos y gráficas de hardware real (8 qubits Kingston y Marrakesh, 16 qubits Kingston, y `origen_qpu_report_10.json` de 8 qubits en Marrakesh).
 - `results/results-9/` y `results/results-10/`: Resultados de las corridas 16Q (reporte, conteos crudos, gráficas y zip de resultados).
+- `paper/`: Sección experimental lista para LaTeX (`.tex`) y Word (`.docx`).
+- Raíz: `pyproject.toml`, `requirements.txt`, `.gitignore` y `LICENSE`.
