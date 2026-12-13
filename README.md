@@ -1,4 +1,6 @@
 # Teoría Ipsofacto ORIGEN — Validación Numérica, Astrofísica y en Hardware Cuántico
+[![Dependency Graph](https://github.com/dcpracmatic-prog/teoria-ipsofacto-origen/actions/workflows/dependabot/update-graph/badge.svg)](https://github.com/dcpracmatic-prog/teoria-ipsofacto-origen/actions/workflows/dependabot/update-graph)
+[![ORIGEN Unit Tests](https://github.com/dcpracmatic-prog/teoria-ipsofacto-origen/actions/workflows/tests.yml/badge.svg)](https://github.com/dcpracmatic-prog/teoria-ipsofacto-origen/actions/workflows/tests.yml)
 
 **Autor:** Arturo Salvador Balderas Hernández — ORCID [0009-0002-9090-8778](https://orcid.org/0009-0002-9090-8778)
 
